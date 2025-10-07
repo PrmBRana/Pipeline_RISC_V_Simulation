@@ -1,0 +1,115 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Thu Sep 25 12:20:16 2025
+[*]
+[dumpfile] "/home/prem/asic_tools/RISC_V/RGB/pipeline/Top.vcd"
+[dumpfile_mtime] "Thu Sep 25 11:34:17 2025"
+[dumpfile_size] 39298
+[savefile] "/home/prem/asic_tools/RISC_V/RGB/pipeline/result/Data1.gtkw"
+[timestart] 0
+[size] 1920 1033
+[pos] -51 -51
+*-15.063893 120000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 297
+[signals_width] 302
+[sst_expanded] 1
+[sst_vpaned_height] 309
+@28
+Top.clk
+Top.reset
+@200
+-***********Instruction Fetch
+@22
+Top.PCD_top[31:0]
+Top.PCF[31:0]
+@28
+Top.PCSCR_top
+@22
+Top.PCPLUS4_top[31:0]
+Top.Instruction1_out[31:0]
+@200
+-************Instruction Decode
+@22
+Top.INSTRUCTION[31:0]
+@28
+Top.RegWrite_top
+Top.ResultSrcD_top[1:0]
+Top.memWriteD_top
+Top.jumpD_top
+Top.jumpRD_top
+Top.BranchD_top
+@22
+Top.ALUControlD_top[3:0]
+@28
+Top.ALUSrcD_top
+Top.ImmSrc_top[1:0]
+Top.FUN3_top[2:0]
+Top.ALUtyp_top[1:0]
+@22
+Top.RD1_top[31:0]
+Top.RD2_top[31:0]
+Top.ImmExtD_top[31:0]
+@200
+-***********Execute Stage
+@22
+Top.PCE_top[31:0]
+Top.ALUControlE_top[3:0]
+@28
+Top.ALUSrcE_top
+Top.RegWriteE_top
+Top.ResultSrcE_top[1:0]
+Top.MemWriteE_top
+Top.BranchE_top
+Top.JumpE_top
+Top.JumpRE_top
+Top.FUN3E_top[2:0]
+Top.ALUTypE_top[1:0]
+@22
+Top.RD1E_top[31:0]
+Top.RD2E_top[31:0]
+Top.ImmExtE_top[31:0]
+Top.Rs1E_top[4:0]
+Top.Rs2E_top[4:0]
+Top.RdE_top[4:0]
+@28
+Top.ForwardAE_top[1:0]
+@22
+Top.SrcA_top[31:0]
+@28
+Top.ForwardBE_top[1:0]
+@22
+Top.outB_top[31:0]
+Top.ScrB_top[31:0]
+Top.PCTarget_top[31:0]
+@28
+Top.ANDout_top
+Top.zero_TOP
+@22
+Top.ALUResultE_top[31:0]
+@200
+-********** Memory Stage
+@22
+Top.WriteDataM_top[31:0]
+Top.RdM_top[4:0]
+@28
+Top.RegWriteM_top
+Top.ResultSrcM_top[1:0]
+Top.ResultSrcM_top[1:0]
+Top.MemWriteM_top
+Top.FUN3M_top[2:0]
+@22
+Top.ALUResultM_top[31:0]
+Top.Datamem_top[31:0]
+@200
+-*******************Writeback Stage
+@22
+Top.ALUResultW_top[31:0]
+Top.ReadDataW_top[31:0]
+Top.RdW_top[4:0]
+@28
+Top.RegWriteW_top
+Top.ResultSrcW_top[1:0]
+@22
+Top.ResultW_top[31:0]
+[pattern_trace] 1
+[pattern_trace] 0
